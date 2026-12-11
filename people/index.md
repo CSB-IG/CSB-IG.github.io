@@ -15,11 +15,11 @@ layout: page
 * __Alejandra Paulina Pérez-González__, Ph.D. candidate (Biomedical Sciences)
 * __Paola Elena García-Vázquez__, Ph.D. candidate (Medical, Odontological and Health Sciences)
 * __Martín Ruhle Boggi__, Ph.D. candidate (Biomedical Sciences)
-* __Fryda Fernanda Solis-Roldan__, Ph.D. candidate (Medical Sciences MD/PhD track)
+* __Fryda Fernanda Solis-Roldan__, Ph.D. candidate (Medical Sciences)
 * __José Joel Ruíz-Hernández__, Ph.D. student (Biochemical Sciences)
 * __Miguel Atl Silva-Magaña__, Ph.D. student (Biochemical Sciences) 
 * __Allan Miyazono-Ushijima__, Ph.D. student (Computer Science) 
-* __Emilio Sosa-Díaz__, Ph.D. student (Medical Sciences MD/PhD track)
+* __Emilio Sosa-Díaz__, Ph.D. student (Medical Sciences)
 * __Ana Lucía López-Gurgua__,  Ph.D. student (Integrative Biology)
 
 ---
@@ -27,7 +27,7 @@ layout: page
 * __Marco Antonio Pita-Galeana__, M.Sc. student (Biochemical Sciences)
 * __Arturo Bojorquez-Márquez__, M.Sc. student (Health Sciences)
 * __Keila Adonai Pérez-Fuentes__, M.Sc. student (Biochemical Sciences)
-* __Carlos Alberto Sánchez-Sánchez__, M.Sc. student (Mathematics) 
+* __Carlos Alberto Sánchez-Sánchez__, M.Sc. student (Applied Mathematics) 
 * __Jorge Luis Gómez-Hernández__, M.Sc. student (Biochemical Sciences)
 * __Paula Camila Barrios Cervantes__, M.Sc. student (Biological Sciences)
 * __José Manuel Pastelín-Morales__, M.Sc. student (Biotechnology)
@@ -36,15 +36,12 @@ layout: page
 ---
 
 ### Undergraduate Students
-* __Mariana Hernández Aguilar__, Research Intern (Medicine)
 * __Pablo Jiménez Feria__, Research Intern (Medicine)
 * __Astrid Jacqueline Miranda-Miranda__, Research Intern (Medicine) (Medical Sciences MD/PhD track)
 * __Sofía Alva-Torres__, Undergraduate Research Intern (Nutritional & Food Sciences)
 * __Danae Alejandra Cortes-García__, Undergraduate Research Intern (Neuroscience)
 * __Silvana Yalú Cristo-Martínez__, Undergraduate Research Intern (Genomic Sciences)
-* __Ximena Fernández-Sánchez__, Undergraduate Research Intern (Neuroscience) 
 * __Valentina Arias Díaz__, Undergraduate Research Intern (Genomic Sciences)
-* __Daniel Chagüén-Hernandez__, Undergraduate Research Intern (Neuroscience)
 * __Rafael Díaz-Martínez__, Undergraduate Research Intern (Genomic Sciences)
 
 
@@ -73,7 +70,7 @@ layout: page
   
 
 (Masters Students)
-* __Miguel Ángel Díaz-Campos__, M.Sc. (Biochemical Sciences) currently Research Assistant at the Institute for Biomedical Research at UNAM, México
+* __Miguel Ángel Díaz-Campos__, M.Sc. (Biochemical Sciences) currently Research Assistant at the Mayo Clinic, Rochester, USA and at the Institute for Biomedical Research at UNAM, México
 * __Ernesto Paas-Oliveros, M.Sc.__ (Biochemical Sciences), currently Graduate Research Assisstant joint project UC Berkeley USA / National Institute of Genomic Medicine, Mexico
 * __María Fernanda Cortés-Sierra, M.Sc.__  (Biochemical Sciences), currently Lab Manager at Mixcoac Clinical Facilities, México
 * __Karina Reyes López, M.Sc.__ (Biochemical Sciences) currently Deputy Director of Forensic Genetics at National Comission for Searching Missing Persons - Forensics, México
@@ -86,7 +83,9 @@ layout: page
 * __Tadeo Velázquez-Caldelas__ (Biochemical Sciences) currently working in the Private sector, México
 
 (Undergrads & Interns)
-
+* __Daniel Chagüén-Hernandez__, Undergraduate Research Intern (Neuroscience), just graduated
+* __Mariana Hernández Aguilar__, Research Intern (Medicine) currently Trauma and Orthopaedics fellow, National Institute of Rehabilitation, Mexico
+* __Ximena Fernández-Sánchez__, Undergraduate Research Intern (Neuroscience) currently graduate student at EPSRC CDT, Oxford University, UK
 * __Aidee Lashmi García Kroepfly__, Undergraduate student (Neuroscience) currently Ph.D. student at Max Planck Institute for Biological Intelligence, Munich, Germany
 * __Emiliano Gómez Montañez__, Undergraduate student (Medicine) currently Medical Residence at the National Institute of Genomic Medicine, México
 * __Abel Isaias Gutierrez Cruz__, Undergraduate student (Pharmaceutical chemistry) currently Financial Data Scientist at Arkham, México
